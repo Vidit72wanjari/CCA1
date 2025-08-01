@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Single Panel Layout</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: Arial, sans-serif;
+      background-color: #999;
+    }
+
+    .panel {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      border: 8px solid white;
+      padding: 1rem;
+      background-color: #ccc;
+    }
+
+    .top-header {
+      background-color: #444;
+      color: white;
+      text-align: center;
+      padding: 0.5rem;
+    }
+
+    .nav-bar {
+      background-color: #666;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      padding: 0.5rem;
+    }
+
+    .nav-bar a {
+      color: white;
+      text-decoration: none;
+      padding: 0.25rem 0.5rem;
+    }
+
+    .nav-bar a:hover {
+      text-decoration: underline;
+    }
+
+    .main-content {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      background-color: #f4f4f4;
+      margin: 1rem 0;
+      min-height: 200px;
+    }
+
+    .sidebar {
+      background-color: #ddd;
+      flex: 1 1 200px;
+      min-height: 200px;
+      margin: 0.5rem;
+    }
+
+    .content {
+      flex: 2 1 400px;
+      background-color: #fff;
+      margin: 0.5rem;
+      min-height: 200px;
+      padding: 1rem;
+    }
+
+    .footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <header class="top-header">
+      <h1>i am header</h1>
+    </header>
+
+    <nav class="nav-bar">
+      <a href="#">Home</a>
+      <a href="#">Product</a>
+      <a href="#">Contacts</a>
+    </nav>
+
+    <main class="main-content">
+      <aside class="sidebar left-sidebar">
+        <p>i m left sidebar</p>
+      </aside>
+
+      <section class="content">
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam porta, sapien nec tincidunt imperdiet, velit est vehicula eros, at dignissim nisi justo sed purus.</p>
+      </section>
+
+      <aside class="sidebar right-sidebar">
+        <p>im right side</p>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <p>im footer</p>
+      <!-- <p>i'footer</p> -->
+    </footer>
+  </div>
+</body>
+</html>
